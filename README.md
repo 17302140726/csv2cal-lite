@@ -51,7 +51,7 @@ Exit code `1` means some rows were skipped — pipe it into your alerting.
 
 ## Pro edition
 
-This is the free **lite** edition. The **Pro** edition ([agentechip.com](https://agentechip.com)) adds:
+This is the free **lite** edition. The **Pro** edition ([CSV2Cal on Gumroad — $19](https://qiliang.gumroad.com/l/zguel)) adds:
 
 - **Chinese headers** (标题/日期/时间/描述/地点) — for Chinese Excel exports
 - `--day-first` EU date order (`30/09/2026`)
@@ -59,6 +59,8 @@ This is the free **lite** edition. The **Pro** edition ([agentechip.com](https:/
 - Per-row alarm overrides (`alarm_hours` column) and `--no-alarm`
 - End-date / end-time ranges for multi-day events
 - Step-by-step import guides for Google / Outlook / Apple
+
+More zero-dependency automation tools → <https://qiliang.gumroad.com>
 
 ## License
 
